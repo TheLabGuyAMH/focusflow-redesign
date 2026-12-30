@@ -2,7 +2,7 @@
 
 A cyberpunk-themed Pomodoro timer and productivity companion built with React, TypeScript, and Tailwind CSS. FocusFlow combines a neon-glow timer with ambient soundscapes, session journaling, and productivity analytics — all wrapped in a retro-futuristic terminal aesthetic.
 
-**Live demo:** https://anthonyhinojosa77.github.io/focusflow-redesign/
+**Live demo:** https://thelabguyamh.github.io/focusflow-redesign/
 
 ## Features
 
@@ -42,11 +42,11 @@ A cyberpunk-themed Pomodoro timer and productivity companion built with React, T
 
 ### Installation
 
-On Anthony's Mac, create the disposable checkout with `~/.local/bin/agent-workspace new AnthonyHinojosa77/focusflow-redesign` and use the returned directory, following the managed agreement. For another host:
+On Anthony's Mac, create the disposable checkout with `~/.local/bin/agent-workspace new TheLabGuyAMH/focusflow-redesign` and use the returned directory, following the managed agreement. For another host:
 
 ```bash
 # Clone the repository
-git clone --depth 1 --single-branch --no-tags https://github.com/AnthonyHinojosa77/focusflow-redesign.git
+git clone --depth 1 --single-branch --no-tags https://github.com/TheLabGuyAMH/focusflow-redesign.git
 cd focusflow-redesign
 
 # Install dependencies
